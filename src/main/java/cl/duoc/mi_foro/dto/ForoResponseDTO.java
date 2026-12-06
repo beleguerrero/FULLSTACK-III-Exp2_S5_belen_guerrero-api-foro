@@ -18,11 +18,11 @@ public class ForoResponseDTO {
     private String contenido;
     private LocalDateTime fecha;
     private LocalDateTime fecha_actualizacion;
-    // private Long u_id;
+    private Long usuarioId;
     private String usuario;
-    // private Long ef_id;
+    private Long estadoId;
     private String estado;
-    // private Long c_id;
+    private Long categoriaId;
     private String categoria;
     // private Integer activo;
 }

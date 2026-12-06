@@ -211,11 +211,14 @@ public class ForoService {
             foro.getContenido(),
             foro.getFecha(),
             foro.getFechaActualizacion(),
-            // foro.getUsuarioId().toString(),
+            foro.getUsuario().getId(),
             foro.getUsuario().getUsuario(),
+            foro.getEstado().getId(),
             foro.getEstado().getNombre(),
+            foro.getCategoria().getId(),
             foro.getCategoria().getNombre()
         );
     }
+
 
 }

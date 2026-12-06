@@ -34,6 +34,10 @@ public class SecurityConfig {
         // .authorizeHttpRequests(auth -> auth.requestMatchers("/api/**").authenticated().anyRequest().permitAll())
         .authorizeHttpRequests(auth -> auth
             .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
+            .requestMatchers(HttpMethod.GET, "/api/mi-foro/foros").permitAll()
+            .requestMatchers(HttpMethod.GET, "/api/mi-foro/foros/**").permitAll()
+            .requestMatchers(HttpMethod.GET, "/api/mi-foro/categorias").permitAll()
+            .requestMatchers(HttpMethod.GET, "/api/mi-foro/categorias/**").permitAll()
             .anyRequest().authenticated()
         )
         .exceptionHandling(exception -> exception.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
